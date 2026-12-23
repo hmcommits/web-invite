@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8E6924"/>
+      <stop offset="45%" stop-color="#F4DC9A"/>
+      <stop offset="100%" stop-color="#9A7126"/>
+    </linearGradient>
+    <linearGradient id="drape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#3E0813"/>
+    </linearGradient>
+    <radialGradient id="agni" cx="50%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FAF2E4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#FAF2E4"/>
+  <circle cx="300" cy="340" r="220" fill="url(#glow)"/>
+  <!-- Mandap Canopy Roof -->
+  <path d="M90 175 L300 90 L510 175 Z" fill="url(#drape)" stroke="#8E6924" stroke-width="3"/>
+  <path d="M120 175 Q300 215 480 175" fill="#991B1B" stroke="#C9A24D" stroke-width="2.5"/>
+  <circle cx="300" cy="82" r="10" fill="url(#brass)"/>
+  <path d="M294 72 L300 48 L306 72 Z" fill="url(#brass)"/>
+  <!-- Carved Pillars -->
+  <rect x="135" y="175" width="24" height="275" rx="4" fill="#D6B28D" stroke="#8E6924" stroke-width="2"/>
+  <rect x="441" y="175" width="24" height="275" rx="4" fill="#D6B28D" stroke="#8E6924" stroke-width="2"/>
+  <rect x="122" y="446" width="50" height="16" rx="3" fill="#B88E63" stroke="#8E6924" stroke-width="2"/>
+  <rect x="428" y="446" width="50" height="16" rx="3" fill="#B88E63" stroke="#8E6924" stroke-width="2"/>
+  <!-- Marigold Torans on Arch -->
+  <path d="M159 180 Q230 235 300 185 Q370 235 441 180" fill="none" stroke="#D97706" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M159 182 Q230 237 300 187 Q370 237 441 182" fill="none" stroke="#FFFBEB" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 15"/>
+  <!-- Vertical Floral Pillar Garlands -->
+  <line x1="147" y1="185" x2="147" y2="435" stroke="#EA580C" stroke-width="9" stroke-dasharray="2 13" stroke-linecap="round"/>
+  <line x1="453" y1="185" x2="453" y2="435" stroke="#EA580C" stroke-width="9" stroke-dasharray="2 13" stroke-linecap="round"/>
+  <!-- Marble Step Base -->
+  <rect x="105" y="462" width="390" height="18" rx="6" fill="#E8D8BE" stroke="#8E6924" stroke-width="1.8"/>
+  <!-- Sacred Kalash Pots -->
+  <ellipse cx="205" cy="442" rx="18" ry="20" fill="url(#brass)" stroke="#785414" stroke-width="1.6"/>
+  <path d="M192 426 Q205 404 218 426" fill="#15803D"/>
+  <circle cx="205" cy="422" r="8" fill="#92400E"/>
+  <ellipse cx="395" cy="442" rx="18" ry="20" fill="url(#brass)" stroke="#785414" stroke-width="1.6"/>
+  <path d="M382 426 Q395 404 408 426" fill="#15803D"/>
+  <circle cx="395" cy="422" r="8" fill="#92400E"/>
+  <!-- Copper Havan Agni Kund -->
+  <polygon points="246,462 354,462 338,424 262,424" fill="#9A3412" stroke="#8E6924" stroke-width="2"/>
+  <rect x="256" y="416" width="88" height="10" rx="2" fill="url(#brass)" stroke="#785414" stroke-width="1.5"/>
+  <!-- Sacred Agni Flame -->
+  <path d="M300 322 C330 362 336 392 300 416 C264 392 270 362 300 322 Z" fill="url(#agni)"/>
+  <path d="M300 350 C316 374 318 396 300 414 C282 396 284 374 300 350 Z" fill="#FEF9C3"/>
+</svg>

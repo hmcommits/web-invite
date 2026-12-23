@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8E6924"/>
+      <stop offset="50%" stop-color="#F4DC9A"/>
+      <stop offset="100%" stop-color="#8E6924"/>
+    </linearGradient>
+    <linearGradient id="champagne" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE1C8"/>
+      <stop offset="100%" stop-color="#D2B486"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="#FAF2E4"/>
+  <line x1="70" y1="120" x2="530" y2="120" stroke="url(#brass)" stroke-width="10" stroke-linecap="round"/>
+  <line x1="95" y1="120" x2="95" y2="690" stroke="url(#brass)" stroke-width="8"/>
+  <line x1="505" y1="120" x2="505" y2="690" stroke="url(#brass)" stroke-width="8"/>
+  <line x1="70" y1="690" x2="530" y2="690" stroke="url(#brass)" stroke-width="9" stroke-linecap="round"/>
+  <!-- Left: Obsidian Velvet Bandhgala Suit -->
+  <g transform="translate(155, 130)">
+    <path d="M55 0 Q55 -16 65 -16 Q75 -16 75 0 L120 35 L10 35 Z" fill="none" stroke="#8E6924" stroke-width="4"/>
+    <path d="M18 35 L112 35 L134 185 L108 190 L98 92 L98 285 L32 285 L32 92 L22 190 L-4 185 Z" fill="#23191B" stroke="#8E6924" stroke-width="2"/>
+    <polygon points="80,75 94,75 91,62 83,62" fill="#F4DC9A"/>
+    <rect x="38" y="285" width="23" height="205" fill="#1C1415" stroke="#524144" stroke-width="1.2"/>
+    <rect x="69" y="285" width="23" height="205" fill="#1C1415" stroke="#524144" stroke-width="1.2"/>
+  </g>
+  <!-- Right: Champagne Tissue Silk Draped Saree -->
+  <g transform="translate(325, 130)">
+    <path d="M55 0 Q55 -16 65 -16 Q75 -16 75 0 L115 35 L15 35 Z" fill="none" stroke="#8E6924" stroke-width="4"/>
+    <path d="M30 38 L100 38 L92 118 L38 118 Z" fill="#3B0A14" stroke="#F4DC9A" stroke-width="2"/>
+    <path d="M38 128 L92 128 L128 492 L2 492 Z" fill="url(#champagne)" stroke="#8E6924" stroke-width="2"/>
+    <path d="M4 456 L126 456 L128 492 L2 492 Z" fill="#3B0A14" stroke="#F4DC9A" stroke-width="1.8"/>
+    <!-- Saree Pallu across shoulder -->
+    <path d="M26 38 L66 38 L122 390 L88 395 Z" fill="#DFC9A4" stroke="#8E6924" stroke-width="1.8"/>
+  </g>
+</svg>

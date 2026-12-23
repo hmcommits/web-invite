@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sindoor: #3e0813;
+  --sindoor-deep: #26040b;
+  --parchment: #faf2e4;
+  --parchment-warm: #efe3cc;
+  --gold-grad: linear-gradient(135deg, #8e6924 0%, #d7b463 36%, #f4dc9a 56%, #b68c36 78%, #8e6924 100%);
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: #26040b;
+  color: #231513;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-gold {
+  background: var(--gold-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gold-metallic {
+  background: var(--gold-grad);
+}
+
+/* Rich multi-stop warm sandstone, turmeric-amber & rose-ivory heritage surface */
+.paper-grain {
+  background-color: #f9efdd;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0.72 0 1 0 0 0.56 0 0 1 0 0.36 0 0 0 0.065 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 12% 18%, rgba(217, 119, 6, 0.13), transparent 46%),
+    radial-gradient(circle at 88% 76%, rgba(159, 18, 57, 0.09), transparent 48%),
+    radial-gradient(circle at 50% 45%, rgba(244, 220, 154, 0.25), transparent 64%),
+    linear-gradient(170deg, #fcf4e6 0%, #f5e2c3 48%, #f8ebd6 78%, #eed3ac 100%);
+}
+
+/* Warm antique saffron-rose heritage surface for Itinerary & Moments */
+.paper-grain-warm {
+  background-color: #f4e4c7;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0.68 0 1 0 0 0.52 0 0 1 0 0.35 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 85% 15%, rgba(23, 67, 52, 0.08), transparent 45%),
+    radial-gradient(circle at 15% 65%, rgba(217, 119, 6, 0.14), transparent 48%),
+    radial-gradient(circle at 82% 85%, rgba(136, 19, 55, 0.1), transparent 46%),
+    linear-gradient(165deg, #f8ebd4 0%, #efd7b3 45%, #f5e3c6 76%, #ead0a7 100%);
+}
+
+/* Rich royal plum-sindoor-wine velvet gradient */
+.velvet-grain {
+  background-color: #2b050d;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0.9 0 1 0 0 0.75 0 0 1 0 0.5 0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23v)'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 18% 18%, rgba(217, 119, 6, 0.16), transparent 42%),
+    radial-gradient(circle at 84% 72%, rgba(244, 220, 154, 0.11), transparent 46%),
+    radial-gradient(circle at 50% 45%, rgba(107, 15, 42, 0.45), transparent 65%),
+    linear-gradient(170deg, #4b0b1a 0%, #320611 45%, #23030a 100%);
+}
+
+@layer components {
+  /* Heirloom inset double-hairline frame */
+  .heirloom-card {
+    position: relative;
+    box-shadow:
+      inset 0 0 0 1px rgba(201, 162, 77, 0.55),
+      0 20px 50px rgba(48, 6, 13, 0.11);
+  }
+
+  .heirloom-card::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 1px solid rgba(182, 140, 54, 0.3);
+    border-radius: inherit;
+    pointer-events: none;
+  }
+}
+
+/* Jharokha cusped royal arch silhouette */
+.jharokha-mask {
+  border-radius: 50% 50% 14px 14px / 34% 34% 14px 14px;
+}
+
+@keyframes gentleSway {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes diyaFlicker {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes mandalaPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.09);
+    opacity: 0.25;
+  }
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-sway {
+  transform-origin: top center;
+  animation: gentleSway 5.5s ease-in-out infinite;
+}
+
+.animate-diya {
+  animation: diyaFlicker 2.8s ease-in-out infinite;
+}
+
+.animate-mandala-pulse {
+  animation: mandalaPulse 2.6s ease-in-out infinite;
+}
+
+.animate-slow-spin {
+  animation: slowSpin 42s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sway,
+  .animate-diya,
+  .animate-mandala-pulse,
+  .animate-slow-spin {
+    animation: none;
+  }
+}

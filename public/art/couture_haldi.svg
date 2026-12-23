@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8E6924"/>
+      <stop offset="50%" stop-color="#F4DC9A"/>
+      <stop offset="100%" stop-color="#8E6924"/>
+    </linearGradient>
+    <linearGradient id="marigold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="#FAF2E4"/>
+  <!-- Brass Boutique Rack -->
+  <line x1="70" y1="120" x2="530" y2="120" stroke="url(#brass)" stroke-width="10" stroke-linecap="round"/>
+  <line x1="95" y1="120" x2="95" y2="690" stroke="url(#brass)" stroke-width="8"/>
+  <line x1="505" y1="120" x2="505" y2="690" stroke="url(#brass)" stroke-width="8"/>
+  <line x1="70" y1="690" x2="530" y2="690" stroke="url(#brass)" stroke-width="9" stroke-linecap="round"/>
+  <!-- Garlands on Rack Corners -->
+  <circle cx="95" cy="120" r="14" fill="#EA580C"/>
+  <circle cx="505" cy="120" r="14" fill="#EA580C"/>
+  <!-- Left: Men's Ivory Kurta & Mustard Nehru Jacket -->
+  <g transform="translate(155, 130)">
+    <path d="M55 0 Q55 -16 65 -16 Q75 -16 75 0 L120 35 L10 35 Z" fill="none" stroke="#8E6924" stroke-width="4"/>
+    <path d="M18 35 L112 35 L132 180 L108 186 L98 92 L98 310 L32 310 L32 92 L22 186 L-2 180 Z" fill="#FFFBF2" stroke="#D6C3A5" stroke-width="2"/>
+    <path d="M35 35 L95 35 L100 220 L30 220 Z" fill="url(#marigold)" stroke="#92400E" stroke-width="2"/>
+    <line x1="65" y1="35" x2="65" y2="220" stroke="#78350F" stroke-width="2"/>
+    <circle cx="65" cy="70" r="3" fill="#FEF08A"/>
+    <circle cx="65" cy="105" r="3" fill="#FEF08A"/>
+    <circle cx="65" cy="140" r="3" fill="#FEF08A"/>
+    <rect x="40" y="310" width="22" height="175" fill="#F5EBDC" stroke="#D6C3A5" stroke-width="1.5"/>
+    <rect x="68" y="310" width="22" height="175" fill="#F5EBDC" stroke="#D6C3A5" stroke-width="1.5"/>
+  </g>
+  <!-- Right: Women's Chanderi Marigold & Emerald Lehenga -->
+  <g transform="translate(325, 130)">
+    <path d="M55 0 Q55 -16 65 -16 Q75 -16 75 0 L115 35 L15 35 Z" fill="none" stroke="#8E6924" stroke-width="4"/>
+    <!-- Choli -->
+    <path d="M30 38 L100 38 L92 122 L38 122 Z" fill="#174334" stroke="#C9A24D" stroke-width="2"/>
+    <!-- Flowing Lehenga Skirt -->
+    <path d="M38 134 L92 134 L152 485 L-22 485 Z" fill="url(#marigold)" stroke="#92400E" stroke-width="2"/>
+    <path d="M-16 452 L146 452 L152 485 L-22 485 Z" fill="#174334" stroke="#F4DC9A" stroke-width="2"/>
+    <!-- Gold Pleat Lines -->
+    <line x1="50" y1="138" x2="22" y2="452" stroke="#FDE68A" stroke-width="1.5" opacity="0.6"/>
+    <line x1="65" y1="138" x2="65" y2="452" stroke="#FDE68A" stroke-width="1.5" opacity="0.6"/>
+    <line x1="80" y1="138" x2="108" y2="452" stroke="#FDE68A" stroke-width="1.5" opacity="0.6"/>
+    <!-- Sheer Organza Dupatta Drape -->
+    <path d="M98 40 Q135 200 112 365 L86 355 Q105 210 78 45 Z" fill="#FEF3C7" fill-opacity="0.72" stroke="#D7B463" stroke-width="1.8"/>
+  </g>
+</svg>
