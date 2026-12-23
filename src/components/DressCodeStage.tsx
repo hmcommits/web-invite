@@ -3,10 +3,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { WEDDING } from "../data/wedding";
 import {
-  CornerFiligree,
   DeckledDivider,
   EthnicJaaliBackdrop,
-  GoldLotusCrest,
   OrnamentalRule,
   WatermarkMandala
 } from "./SvgMotifs";
@@ -98,7 +96,7 @@ export const DressCodeStage: React.FC = () => {
               <ChevronLeft className="h-5 w-5" />
             </button>
 
-            <div className="relative flex h-[350px] w-full max-w-3xl items-center justify-center sm:h-[390px]">
+            <div className="relative flex h-[380px] w-full max-w-3xl items-center justify-center sm:h-[455px]">
               {slides.map((slide, idx) => {
                 const offset = (idx - activeIdx + slides.length) % slides.length;
                 const rel = offset > slides.length / 2 ? offset - slides.length : offset;
@@ -106,9 +104,6 @@ export const DressCodeStage: React.FC = () => {
                 const isAdjacent = Math.abs(rel) === 1;
 
                 if (!isCenter && !isAdjacent) return null;
-
-                const primarySwatch = slide.swatches[0]?.hex || "#5D101E";
-                const secondarySwatch = slide.swatches[2]?.hex || "#C9A24D";
 
                 return (
                   <motion.div
@@ -134,57 +129,13 @@ export const DressCodeStage: React.FC = () => {
                       isCenter ? "" : "cursor-pointer"
                     }`}
                   >
-                    <div
-                      style={{
-                        background: `radial-gradient(circle at 30% 25%, ${secondarySwatch}44, transparent 58%), linear-gradient(155deg, ${primarySwatch} 0%, #240910 100%)`
-                      }}
-                      className="jharokha-mask relative flex flex-1 flex-col items-center justify-center overflow-hidden border border-gold/55 p-5 text-center text-parchment"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 h-full w-full opacity-20"
-                      >
-                        <defs>
-                          <pattern
-                            id={`zari-${slide.id}`}
-                            width="28"
-                            height="28"
-                            patternUnits="userSpaceOnUse"
-                          >
-                            <path
-                              d="M14 2 L26 14 L14 26 L2 14 Z"
-                              fill="none"
-                              stroke="#F4DC9A"
-                              strokeWidth="0.7"
-                            />
-                            <circle cx="14" cy="14" r="1.4" fill="#F4DC9A" />
-                          </pattern>
-                        </defs>
-                        <rect width="100%" height="100%" fill={`url(#zari-${slide.id})`} />
-                      </svg>
-
-                      <CornerFiligree color="#F4DC9A" />
-                      <GoldLotusCrest className="relative z-10 h-14 w-14" />
-
-                      <span className="relative z-10 mt-3 text-[10px] font-semibold uppercase tracking-[0.26em] text-gold-light">
-                        Textile &amp; Palette
-                      </span>
-                      <h4 className="relative z-10 mt-1 font-editorial text-2xl font-semibold text-parchment sm:text-3xl">
-                        {slide.eventTitle}
-                      </h4>
-                      <p className="relative z-10 mt-1.5 max-w-[200px] font-editorial text-sm italic text-parchment/85">
-                        {slide.fabricNote}
-                      </p>
-
-                      <div className="relative z-10 mt-5 flex items-center gap-2">
-                        {slide.swatches.map((sw) => (
-                          <span
-                            key={sw.name}
-                            style={{ backgroundColor: sw.hex }}
-                            className="h-5 w-5 rounded-full border border-gold-light/75 shadow-sm"
-                          />
-                        ))}
-                      </div>
+                    <div className="jharokha-mask relative flex-1 overflow-hidden border border-gold/55 bg-[#EFE3D1]">
+                      <img
+                        src={slide.image}
+                        alt={`${slide.eventTitle} — ${slide.subtitle}`}
+                        decoding="async"
+                        className="h-full w-full object-cover object-center"
+                      />
                     </div>
 
                     <div className="pt-2.5 pb-1 text-center">

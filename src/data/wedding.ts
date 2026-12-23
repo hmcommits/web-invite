@@ -202,7 +202,7 @@ export const WEDDING: WeddingConfig = {
       attire: "Sindoor Maroon, Ivory & Antique Gold",
       description:
         "Seven sacred vows around the ceremonial agni as twilight settles over Lake Pichola and temple bells chime.",
-      illustration: "./art/event_pheras.svg",
+      illustration: "./art/event_pheras.webp",
       startIso: "20270214T173000",
       endIso: "20270214T200000"
     },
@@ -216,7 +216,7 @@ export const WEDDING: WeddingConfig = {
       attire: "Royal Heritage Formal",
       description:
         "A seven-course royal Mewari feast under a canopy of starlight, brass candelabras, and warm live sitar.",
-      illustration: "./art/event_reception.svg",
+      illustration: "./art/event_reception.webp",
       startIso: "20270214T203000",
       endIso: "20270214T233000"
     }
@@ -229,7 +229,7 @@ export const WEDDING: WeddingConfig = {
       fabricNote: "Chanderi, Kota Doria & Fresh Floral Accents",
       menTip: "Ivory or mustard cotton kurta with woven Nehru jacket",
       womenTip: "Marigold or emerald organza sarees, lehengas & floral jewellery",
-      image: "./art/couture_haldi.svg",
+      image: "./art/couture_haldi.webp",
       swatches: [
         { name: "Haldi Saffron", hex: "#E5A023" },
         { name: "Mogra Ivory", hex: "#F5EBDC" },
@@ -244,7 +244,7 @@ export const WEDDING: WeddingConfig = {
       fabricNote: "Raw Silk, Hand-Embroidered Zari & Bandhani",
       menTip: "Deep plum or midnight achkan / embroidered bandhgala",
       womenTip: "Shimmery jewel-toned lehengas or draped metallic sarees",
-      image: "./art/couture_sangeet.svg",
+      image: "./art/couture_sangeet.webp",
       swatches: [
         { name: "Royal Plum", hex: "#4D1734" },
         { name: "Midnight Peacock", hex: "#133B4A" },
@@ -259,7 +259,7 @@ export const WEDDING: WeddingConfig = {
       fabricNote: "Katan Silk, Tissue Brocade & Heirloom Jewellery",
       menTip: "Ivory or beige sherwani paired with a crimson or gold safa",
       womenTip: "Traditional silk sarees or classic lehengas in warm hues",
-      image: "./art/couture_wedding.svg",
+      image: "./art/couture_wedding.webp",
       swatches: [
         { name: "Sindoor Maroon", hex: "#5D101E" },
         { name: "Kagzi Cream", hex: "#EFE1C8" },
@@ -274,7 +274,7 @@ export const WEDDING: WeddingConfig = {
       fabricNote: "Velvet Shawls, Brocade & Fine Pashmina",
       menTip: "Classic black, ivory or charcoal bandhgala with pocket square",
       womenTip: "Regal silk sarees or pastel/gold evening ensembles + shawl",
-      image: "./art/couture_reception.svg",
+      image: "./art/couture_reception.webp",
       swatches: [
         { name: "Velvet Wine", hex: "#3B0A14" },
         { name: "Champagne Silk", hex: "#DFC9A4" },
